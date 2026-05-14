@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookLib - Книга</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-page="book">
+  <header class="topbar">
+    <div class="container nav">
+      <a class="logo" href="./index.html">BookLib</a>
+      <nav class="menu">
+        <a href="./index.html">Главная</a>
+        <a href="./catalog.html">Каталог</a>
+        <a href="./profile.html">Профиль</a>
+        <a href="./admin.html">Админ</a>
+      </nav>
+      <div class="auth-box">
+        <img id="header-mini-avatar" class="header-mini-avatar hidden" alt="" width="32" height="32" />
+        <span id="auth-status" class="auth-status">Гость</span>
+        <button id="open-auth-btn" class="btn auth-btn">Вход / Регистрация</button>
+        <button id="logout-btn" class="btn auth-btn hidden">Выйти</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <a href="./catalog.html" class="back-link">← Назад к каталогу</a>
+    <section id="book-details" class="book-details"></section>
+  </main>
+
+  <div id="auth-modal" class="modal hidden">
+    <div class="modal-content">
+      <h3>Вход и регистрация</h3>
+      <div class="auth-forms">
+        <form id="register-form">
+          <h4>Регистрация</h4>
+          <input name="name" type="text" placeholder="Ваше имя" required />
+          <input name="email" type="email" placeholder="Email" required />
+          <input name="password" type="password" placeholder="Пароль" minlength="6" required />
+          <button type="submit" class="btn">Зарегистрироваться</button>
+        </form>
+        <form id="login-form">
+          <h4>Вход</h4>
+          <input name="email" type="email" placeholder="Email" required />
+          <input name="password" type="password" placeholder="Пароль" required />
+          <button type="submit" class="btn">Войти</button>
+        </form>
+      </div>
+      <p id="auth-message" class="auth-message"></p>
+      <button id="close-auth-btn" class="close-modal">Закрыть</button>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

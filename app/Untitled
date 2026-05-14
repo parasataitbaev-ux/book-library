@@ -1,0 +1,11 @@
+import React from 'react';
+
+export default function Home() {
+  return (
+    <main>
+      {/* Сюда вставьте содержимое вашего body из index.html */}
+      <h1>Мой книжный каталог</h1>
+      <p>Добро пожаловать в базу данных книг.</p>
+    </main>
+  );
+}
